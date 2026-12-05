@@ -1,0 +1,11 @@
+python 3.12.11
+pandas 2.2.3
+numpy 2.5.5
+statsmodels 0.14.1
+jieba 0.42.1
+qhchina 0.2.7
+sha256 8ea83d1511cfe86876f9b0f5afe15c992eaa15db3cc2a7f0b652089528a44128  data/raw/张爱玲全集.txt
+sha256 90749614accd9eaa20389c51baa4ae017ed9dc9dfb6ffc420a2a787237dfa9bd  data/raw/luxun.json
+sha256 c7d3c2664ea518a8d460f7a35ea8c81ad53ad4a3aedfb74c10d8a5e8138edf8e  data/processed/zhang.jsonl
+sha256 91e953971190680fe8b73c9e9a136a1970e5cf2809b3210e7aaa7961d3700081  data/processed/luxun.jsonl
+sha256 1f205979b1a7caf4478af9df89d3a26509831654e9e96f2e44382cf6ebd13bff  data/lexicon/qian_lexicon.json

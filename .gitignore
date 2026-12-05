@@ -1,0 +1,4 @@
+data/raw/
+data/processed/zhang.jsonl
+__pycache__/
+*.pyc
